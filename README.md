@@ -40,3 +40,5 @@ modern Codex builds use for the resume picker.
 
 ChatGPT share pages and Codex rollout files are not public import APIs, so the
 parser and writer are intentionally small and covered by fixtures.
+
+[Offline shared-stream acceptance check (한국어 실행 카드)](docs/workflow-pilot.md)
